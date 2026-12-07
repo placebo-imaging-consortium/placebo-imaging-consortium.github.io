@@ -4,12 +4,14 @@
 #### *Since 2015*
 
 ### Consortium Leaders
-[Ulrike Bingel](https://www.uk-essen.de/clinical_neurosciences_bingel), [Tor Wager](https://pbs.dartmouth.edu/people/tor-wager), [Matthias Zunhammer](https://www.uk-essen.de/clinical_neurosciences_bingel/), [Balint Kincses](https://www.bingellab.de/), and [Tamas Spisák](https://pni-lab.github.io).
+[Ulrike Bingel](https://www.bingellab.de/), [Tor Wager](https://pbs.dartmouth.edu/people/tor-wager), [Matthias Zunhammer](https://www.researchgate.net/profile/Matthias-Zunhammer), [Balint Kincses](https://www.researchgate.net/profile/Balint-Kincses-2), and [Tamas Spisák](https://pni-lab.github.io).
 
 ### Consortium Members
 *Lauren Atlas, PhD, National Center for Complementary and Integrative Health and National Institute of Mental Health, National Institutes of Health, Bethesda, Maryland, and National Institute on Drug Abuse, National Institutes of Health, Baltimore, Maryland, United States*
 
 *Fabrizio Benedetti, MD, University of Turin, Turin, Italy and Plateau Rosà Labs, Plateau Rosà, Switzerland*
+
+*Rotem Botvinik-Nezer, PhD, Department of Psychology, The Hebrew University of Jerusalem, Jerusalem, Israel*
 
 *Christian Büchel, MD, University Medical Center Hamburg–Eppendorf, Hamburg, Germany*
 
@@ -47,13 +49,13 @@
 
 *Siri Leknes, PhD, University of Oslo, Oslo, Norway*
 
+*Fausta Lui, MD, University of Modena e Reggio Emilia, Modena, Italy*
+
 *Karin Meissner, PhD, Coburg University of Applied Sciences, Germany*
 
 *Marian van der Meulen, PhD, Faculty of Humanities, Education and Social Sciences, Université du Luxembourg, Luxembourg*
 
 *Alexa Müllner-Huber, PhD, University of Vienna, Vienna, Austria*
-
-*Fausta Lui, MD, University of Modena e Reggio Emilia, Modena, Italy*
 
 *Carlo A. Porro, MD, PhD, University of Modena e Reggio Emilia, Modena, Italy*
 
@@ -67,9 +69,9 @@
 
 *Irene Tracey, PhD, University of Oxford, Oxford, United Kingdom*
 
-*Zhaoxing Wei, PhD, Department of Psychological and Brain Sciences, Dartmouth College, Hanover, New Hampshire*
+*Zhaoxing Wei, PhD, Department of Psychological and Brain Sciences, Dartmouth College, Hanover, NH, USA*
 
-*Nathalie Wrobel, MD, PhD, Karolinska Institute, Solna, Sweden*
+*Nat Wrobel, PhD, Karolinska Institute, Solna, Sweden*
 
 *Fadel Zeidan, PhD, Wake Forest School of Medicine, Winston-Salem, North Carolina, United States*
 
